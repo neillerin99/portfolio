@@ -3,6 +3,7 @@ import ProjectCard from "@/components/ProjectCard";
 import Wrapper from "@/components/Wrapper";
 import { BiSticker } from "react-icons/bi";
 import { BsBook, BsClipboardCheck } from "react-icons/bs";
+import { FaStore } from "react-icons/fa";
 import { PiChefHat } from "react-icons/pi";
 
 export default function Project() {
@@ -76,6 +77,22 @@ export default function Project() {
                 "nuxtjs",
                 "laravel",
                 "javascript",
+                "php",
+                "git",
+                "ERD",
+                "SCRUM",
+                "Restful API",
+              ]}
+            />
+            <ProjectCard
+              logo={<FaStore className="text-white text-5xl" />}
+              projectTitle="SariTrack"
+              link="https://docs.google.com/document/d/1Bp3V8JSI_WGm5G-i1e3OB0dM41D38B1s_zuvKmdvb7Q/edit?usp=sharing"
+              projectDescription="Currently developing an inventory and sales management system for sari-sari stores using Laravel, PostgreSQL, and React."
+              technologies={[
+                "reactjs",
+                "laravel",
+                "typescript",
                 "php",
                 "git",
                 "ERD",
