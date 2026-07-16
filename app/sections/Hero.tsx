@@ -25,7 +25,6 @@ export default function Hero() {
             <span className="sm:text-xl lg:text-3xl text-bright-blue">{`[`}</span>
             <WordRotate
               words={[
-                "💼 Working for Glophics",
                 "🐧 Learning Ubuntu",
                 "⚛️ Expanding React Knowledge",
                 "🖥️ Sharpening Laravel Skills",
@@ -34,7 +33,7 @@ export default function Hero() {
                 "💬 Happy to Connect",
                 "☕ Powered by Coffee",
                 "🎮 Trying to become Elden Lord",
-                // "🎓 Pursuing Master's",
+                "🎓 Pursuing Master's at University of Tasmania",
               ]}
               className="sm:text-2xl lg:text-xl text-white font-semibold drop-shadow-[0_0_2px_black] "
             />
